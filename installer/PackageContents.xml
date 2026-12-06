@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AutodeskProduct="Navisworks" ProductType="Application"
+  Name="MD Select Similar" AppVersion="1.0.3" Description="Select similar geometry, tag supports, support schedule Excel. Ribbon tab: MD Select Similar. Author: MD (Mayank Dholariya)"
+  Author="MD (Mayank Dholariya)" ProductCode="{D049EBFA-9D61-45DD-B739-10A2EB5F7119}" UpgradeCode="{D049EBFA-9D61-45DD-B739-10A2EB5F7119}" Icon="./Contents/MDSelectSimilar.ico">
+  <CompanyDetails Name="MD (Mayank Dholariya)" />
+  <Components Description="Navisworks 2017">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw14" SeriesMax="Nw14" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2017/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2017" />
+  </Components>
+  <Components Description="Navisworks 2018">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw15" SeriesMax="Nw15" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2018/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2018" />
+  </Components>
+  <Components Description="Navisworks 2019">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw16" SeriesMax="Nw16" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2019/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2019" />
+  </Components>
+  <Components Description="Navisworks 2020">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw17" SeriesMax="Nw17" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2020/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2020" />
+  </Components>
+  <Components Description="Navisworks 2021">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw18" SeriesMax="Nw18" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2021/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2021" />
+  </Components>
+  <Components Description="Navisworks 2022">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw19" SeriesMax="Nw19" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2022/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2022" />
+  </Components>
+  <Components Description="Navisworks 2023">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw20" SeriesMax="Nw20" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2023/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2023" />
+  </Components>
+  <Components Description="Navisworks 2024">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw21" SeriesMax="Nw21" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2024/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2024" />
+  </Components>
+  <Components Description="Navisworks 2025">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw22" SeriesMax="Nw22" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2025/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2025" />
+  </Components>
+  <Components Description="Navisworks 2026">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw23" SeriesMax="Nw23" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2026/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2026" />
+  </Components>
+  <Components Description="Navisworks 2027">
+    <RuntimeRequirements OS="Win64" Platform="NAVMAN|NAVSIM" SeriesMin="Nw24" SeriesMax="Nw24" />
+    <ComponentEntry AppName="MDSelectSimilar" AppType="ManagedPlugin" ModuleName="./Contents/2027/MDSelectSimilar.dll" AppDescription="MD Select Similar for Navisworks 2027" />
+  </Components>
+</ApplicationPackage>

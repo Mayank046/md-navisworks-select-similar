@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RibbonControl x:Uid="MDSelectSimilarRibbon"
+    xmlns="clr-namespace:Autodesk.Windows;assembly=AdWindows"
+    xmlns:local="clr-namespace:Autodesk.Navisworks.Gui.Roamer.AIRLook;assembly=navisworks.gui.roamer"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <RibbonTab Id="ID_MDSS_Tab">
+    <RibbonPanel x:Uid="ID_MDSS_Panel">
+      <RibbonPanelSource x:Uid="ID_MDSS_PanelSource" Title="Select Similar">
+        <local:NWRibbonButton Id="ID_MDSS_Show" Size="Large" Orientation="Vertical" ShowText="True" ShowImage="True" />
+      </RibbonPanelSource>
+    </RibbonPanel>
+  </RibbonTab>
+</RibbonControl>
